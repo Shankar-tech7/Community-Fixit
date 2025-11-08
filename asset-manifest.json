@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Community-FixIt/static/css/main.fa5a0b51.css",
+    "main.js": "/Community-FixIt/static/js/main.0252130e.js",
+    "index.html": "/Community-FixIt/index.html",
+    "main.fa5a0b51.css.map": "/Community-FixIt/static/css/main.fa5a0b51.css.map",
+    "main.0252130e.js.map": "/Community-FixIt/static/js/main.0252130e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fa5a0b51.css",
+    "static/js/main.0252130e.js"
+  ]
+}
