@@ -1,0 +1,17 @@
+{
+  "name": "civicfix",
+  "version": "1.0.0",
+  "description": "CivicFix - Smart Public Issue Reporting System (React + Node + MongoDB)",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm run start --prefix server",
+    "server": "npm run dev --prefix server",
+    "client": "npm start --prefix client",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm start --prefix client\""
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
